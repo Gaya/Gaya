@@ -1,4 +1,6 @@
-# Hi.
+# Complex problems, simple software.
+
+> Freelance developer & hands-on advisor near Eindhoven, NL. I learn your domain, find the simplest solution that works, and build it.
 
 ### I am a freelance developer specialising in JavaScript, React, Node.js, and TypeScript
 
